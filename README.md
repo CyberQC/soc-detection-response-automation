@@ -1,6 +1,6 @@
 # SOC Detection & Response Automation Lab
 
-A hands-on, tutorial-guided security operations lab implementing Windows process monitoring, custom SIEM detection, automated alert processing, and file reputation enrichment. Completed and validated through VirusTotal enrichment in September 2026.
+A hands-on operations lab implementing Windows process monitoring, custom SIEM detection, automated alert processing, and file reputation enrichment. Completed and validated through VirusTotal enrichment in September 2026.
 
 ## Architecture
 
